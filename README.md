@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Voice%20Code%20Agent_%20Neon%20AI%20Coding%20Assistant.png" width="100%">
+</p>
+
 # 🎙️ Voice-Powered AI Coding Agent
 
 An intelligent AI coding assistant that allows users to interact through voice and text commands. Built using Python, Google Gemini, LangChain and LangGraph.
