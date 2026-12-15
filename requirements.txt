@@ -1,0 +1,12 @@
+langchain
+langchain-google-genai
+langchain-community
+langchain-experimental
+langchain-tavily
+langgraph
+python-dotenv
+rich
+numpy
+sounddevice
+soundfile
+assemblyai
